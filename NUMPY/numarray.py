@@ -125,21 +125,23 @@ import numpy as np
 # print()
 # print(np.eye(3,5)) # 3*5 matrix 2D
 
-
+## ---------------------------------------------------------------------
+## WE CAN DO ALL MATHEMATICAL OPERATOR ON ARRAY EITHER SHAPE / ORDER SAME OR NOT (same ho ya na ho shape tab bhi )
 ##📌 ARRAY OPERATIONS 💡
-## SCALAR OPERATIONS:
+## 🚨💡SCALAR OPERATIONS:
+## NOTE: WORK ON EACH ELEMENT :
 
-# a1 = np.arange(12).reshape(3,4)
-# a2 = np.arange(12,24).reshape(3,4)
+a1 = np.arange(12).reshape(3,4)
+a2 = np.arange(12,24).reshape(3,4)
 # print(a1)
 # print()
-# print( a1**2)
+# print( a1**2) ## WHOLE POWER 2 ON EACH ELEMENT OF MATRIX
 # print()
-# print(a1+5)
+# print(a1+5) ## ADDING +5 WITH EACH ELEMENT :
 # print()
 # print(a1/3)
 
-## 💡RELATIONAL OPERATION:
+## 🚨💡RELATIONAL OPERATION: NOTE : BOOLEAN :
 # print(a2)
 # print(a2>5) ## checking does all elements of a2 is greater then 5
 # print(a2>25)
@@ -148,22 +150,62 @@ import numpy as np
 # print(a1<a2)
 
 
+#----------------------------------------------------------------------------------------
+
+###📌VECTORIZATION :
+
 ## 🎯PART 3 : VECTOR OPERATION : ORDER/SHAPE SHOULD BE SAME ! BETWEEN TWO MATRIX/ARRAY:
-# print(a1)
+# print(a1)             ## IF SHAPE NOT SAME BROADCASTING RULE FOLLOW:
+                        ## IN MATH NOT ALLOWED TO ADD TWO MATRICES OF DIFF SHAPE :
 # print(a2)
 # print()
-# print(a1*a2)
+
+##  print(a1+a2)  💡 ELEMENT BY ELEMENT + AND * AND / AND - OPERATION 
+
+## 🚨💡MATRIX MULTIPLICATION : 
+# print(a1*a2)  ## BUT NOT FOLLOW HERE HERE ONLY ELEMENT * ELEMENT NOT FOLLOWS ANY RULE 
+# print(np.dot(a1,a2))  ## SHAPE MAY BE SAME BUT ORDER ME (n*p ❌p*q = n*q RULE APPLY )
+
+# print(a1**a2)
 # print(a1/a2)
 
+###📌VECTORIZATION :
 
-##💡 ROUND FUNCTION  : ROUND WORKS AS ONLY ROUNDOFF
+## 🚨💡PART 1: max/min/sum/product:
+a4 = np.arange(12).reshape(3,4)
+print(a4)
+
+## 🚨🎯NOTE: for the all element we just do simple work 
+
+print(np.max(a4)) # give the maximam element form matrix a4
+print(np,min(a4)) # give the minimum element form matrix a4
+
+print(np.sum(a4)) # give the sum of all element of matrix a4
+print(np.prod(a4)) # give the product of all element of matrix a4
+
+## 🚨🎯NOTE: IF YOU WANT PERFORM THESE OPERATION ROW AND COLOUM WAISE USE AXIS (axis= 0 --> coloum , axis=1 --> row)
+print(np.max(a4,axis=0)) # give the maximam element form matrix a4 of all coloums
+print(np,min(a4,axis=1)) # give the minimum element form matrix a4 of all rows
+
+print(np.sum(a4,axis=0)) # give the sum of all element of all/each coloums of matrix a4
+print(np.prod(a4,axis=1)) # give the product of all element of all/each rows of matrix a4
+
+
+## 🚨💡PART 2: STATICS : means/variance/standerd vari / median:
+
+
+
+## 🚨💡PART 6:
+##🎯 ROUND FUNCTION  : ROUND WORKS AS ONLY ROUNDOFF
+
 # a4 = np.random.random((3,4))*100 # each elements are float 
 # print(a4)
 # print(np.round(a4))
 # print(np.round(np.random.random((2,3))*100))
 
-## FLOOR : FLOOR WORK AS 6.9 --> 6
+
+## 🎯FLOOR : FLOOR WORK AS 6.9 --> 6
 # print(np.floor(np.random.random((2,3))*100))
 
-## CEIL : FLOOR WORK AS 6.9 --> 7
+## 🎯CEIL : FLOOR WORK AS 6.9 --> 7
 # print(np.ceil(np.random.random((2,3))*100))
