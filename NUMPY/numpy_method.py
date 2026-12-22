@@ -4,24 +4,24 @@
 import numpy as np
 
 ## 📌🚨 SORTING: np.sort(array, axis , kind= sort-algo , order ):
-# a = np.random.randint(1,100,15)
-# # print(a)
-# # print()
-# # print(np.sort(a))
+a = np.random.randint(1,100,15)
+print(a)
+print()
+print(np.sort(a))
 
 
-# b = np.random.randint(1,100,24).reshape(6,4)
-# print(b)
-# print()
-# print(np.sort(b)) # by default row wise sorting happend 
-# print(np.sort(b,axis=0)) # because for coloum axis = 0 ,row axis = 1
-# print()
-# print(np.sort(b,axis=0,kind='mergesort')) # by default use 'quicksort'
+b = np.random.randint(1,100,24).reshape(6,4)
+print(b)
+print()
+print(np.sort(b)) # by default row wise sorting happend 
+print(np.sort(b,axis=0)) # because for coloum axis = 0 ,row axis = 1
+print()
+print(np.sort(b,axis=0,kind='mergesort')) # by default use 'quicksort'
 
 # ## 🚨for reverse sorting (descending order) use : np.sort(array)[::-1]
-# print()
-# print(np.sort(a)[::-1])
-# print(np.sort(b,axis=0)[::-1]) # because for coloum axis = 0 ,row axis = 1
+print()
+print(np.sort(a)[::-1])
+print(np.sort(b,axis=0)[::-1]) # because for coloum axis = 0 ,row axis = 1
 
 
 
@@ -30,9 +30,9 @@ import numpy as np
 ## NOTE : value can be --> array, number, etc
 ## if axis not given it convet N-DIMEN into 1D Fist:
 
-# a = np.arange(12)
-# print(a)
-# print(np.append(a,400))
+a = np.arange(12)
+print(a)
+print(np.append(a,400))
 
 b = np.arange(12).reshape(3,4)
 print(b)
