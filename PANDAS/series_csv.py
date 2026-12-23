@@ -2,8 +2,16 @@ import pandas as pd
 import numpy as np
 
 
-## 📌🚨 MAKING SERIES WITH READ_CSV (on the bases of real data sets)
-##  ALSO SERIES METHODS:
+1. 
+	• # * -> Light Green (Headings ke liye best)
+	• # ! -> Red / Alert (Important notes aur warnings ke liye)
+	• # ? -> Blue (Questions ya doubts ke liye)
+	• # TODO -> Orange (Aage kya practice karna hai uske liye)
+	• # -> Normal Grey/Green (Normal explanation ke liye)
+
+
+# *📌🚨 MAKING SERIES WITH READ_CSV (on the bases of real data sets)
+# ! ALSO SERIES METHODS:
 
 
 

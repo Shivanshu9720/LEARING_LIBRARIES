@@ -1,10 +1,13 @@
-## NOTE: ALWAYS READ DOCUMENTATION OF NUMPY FOR DETAILD KNOWLEDGE:
-## LINK : https://numpy.org/doc/2.4/reference/routines.html
-## LINK : https://numpy.org/doc/2.4/reference/routines.sort.html
+"""## NOTE: ALWAYS READ DOCUMENTATION OF NUMPY FOR DETAILD KNOWLEDGE:
+ LINK : https://numpy.org/doc/2.4/reference/routines.html
+ LINK : https://numpy.org/doc/2.4/reference/routines.sort.html"""
+
 import numpy as np
 
-## 📌🚨 SORTING: np.sort(array, axis , kind= sort-algo , order ):
+"" 📌🚨 SORTING: np.sort(array, axis , kind= sort-algo , order ):"""
+
 a = np.random.randint(1,100,15)
+
 print(a)
 print()
 print(np.sort(a))
