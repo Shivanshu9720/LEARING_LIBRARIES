@@ -4,7 +4,7 @@ import numpy as np
 
 """ NOTE:
 HERE WE LEARN DOING MATH OPERATION WITH PANDAS ON SERES DATASETS:
-
+we know all methods and attributes are work on values of series by default :
 """
 
 kohli = pd.read_csv("/mnt/l/DATA-SET/kohli_ipl.csv",index_col='match_no').squeeze()

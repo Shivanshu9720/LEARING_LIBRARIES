@@ -17,7 +17,7 @@ import numpy as np
 # print(type(subs_file)) ## type dataframe
 
 ##🚨BECAUSE NOW WE ARE WORKING ON SERIES DATA SET THAT'S WHY CONVERTING IN SERIES DATA  SET:
-# to convert in series data set:
+# to convert in series data set use a method called --> .squeeze():
 
 
 subs_file = pd.read_csv("/mnt/l/DATA-SET/subs.csv").squeeze()
@@ -28,8 +28,12 @@ subs_file = pd.read_csv("/mnt/l/DATA-SET/subs.csv").squeeze()
 #📌 NOTE: KOHLI IPL CSV FILE : MATCH VS RUN 💡
 kohli = pd.read_csv("/mnt/l/DATA-SET/kohli_ipl.csv").squeeze() ## dont use /mnt/one/
 
+
+#-------------------------------------------------------------------------------------------
+
 ##📌 NOTE💡:
 # if you have multiple coloums in you csv file you can make index kisi specific colum ko 
+
 # file = pd.read_csv(path, index_col='coloum name of csv file').squeeze()
 
 
@@ -71,9 +75,10 @@ actor = pd.read_csv("/mnt/l/DATA-SET/bollywood.csv",index_col='movie').squeeze()
 
 
 ## 💡PART 3: COUNT VALUE:
-## tells the freq of values (occurence) : in dec order (●'◡'●)
-# print(actor.value_counts())
+## tells the freq of values (occurence) , tell you how many time any row/ value are repeat : in dec order (●'◡'●)
 
+print(actor.value_counts())
+print(subs_file.value_counts()) # how many time you get equal subs on many days :
 
 ## 💡PART 5: SORTING:
 ## 1. sorting value: " sort the value of series (not do permanent change in original series)"
@@ -114,5 +119,7 @@ actor = pd.read_csv("/mnt/l/DATA-SET/bollywood.csv",index_col='movie').squeeze()
 
 
 #---------------------------------------------------------------------------------------------------------
+
+
 
 
